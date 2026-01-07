@@ -1,0 +1,16 @@
+{
+  "name": "gusto-example-auth-configured",
+  "version": "1.0.0",
+  "description": "Project with Gusto authentication configured",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@gusto/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  }
+}

@@ -1,0 +1,13 @@
+src/
+node_modules/
+*.log
+.env
+.env.*
+.DS_Store
+coverage/
+.nyc_output/
+test-output/
+.gusto-agent/
+tsconfig.json
+.gitignore
+.eslintrc.js

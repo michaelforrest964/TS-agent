@@ -1,0 +1,14 @@
+{
+  "name": "gusto-example-fresh-start",
+  "version": "1.0.0",
+  "description": "Fresh TypeScript project with no Gusto integration",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  }
+}
